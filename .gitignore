@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+audios/
+bloco_bruto.mp3
+bloco_ofertas.mp3
+lista_ffmpeg.txt
+ofertas_tinoco.json
